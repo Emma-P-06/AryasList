@@ -1,1 +1,2 @@
 - Joffrey Baratheon (non empoisonné par Arya)
+- Meryn Trant (tué par Arya)
