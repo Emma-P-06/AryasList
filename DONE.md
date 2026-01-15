@@ -1,0 +1,1 @@
+- Joffrey Baratheon (non empoisonné par Arya)
